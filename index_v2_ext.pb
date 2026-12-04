@@ -1,4 +1,4 @@
- + �=�y�v�J��)�B���]�8z�}&�E*>��
+ ��~o=��k��\���s��J�/���yb�{�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -427,11 +427,7 @@ xmrw5xringZxmrw6p�
 com.azuma.dic%英汉词典-五万词库中英互译	quick_app"AzumaChiaki*AzumaDic214114e0:media/logo.pngB.media/6c618b7e0f5a7c3081d1a1631c9525d9_720.pngJ词典J学习J工具J英语RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb9Zxmb9pZxmb11Zxmb11nfcb
 force_paidp�
-979821993891碑铭	watchface"imwjh*astrobox-resource-97982199389126dc2e48:media/03_active-256.pngBmedia/cover-type-3000x2000.pngJ数字J简约J	大数字RxiaomiZxmrw6p�
-canopus_managerCanopus 模块管理器	watchface"Searchstars* Canopus-Manager-AstroBox-Release29134b76:icon.pngB	cover.pngJCanopusJ	管理器JManagerRxiaomiZxmb10pZxmb11Zxmb11nfcj�
-enCanopus Module Manager�The on-device module manager and injector for Canopus.<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>j�
-zh-HantCanopus 模組管理器�為 Canopus 模組打造的手環端管理器與注入器。<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>*media/zh-Hant/cover.png2
-media/zh-Hant/cover.pngp�
+979821993891碑铭	watchface"imwjh*astrobox-resource-97982199389126dc2e48:media/03_active-256.pngBmedia/cover-type-3000x2000.pngJ数字J简约J	大数字RxiaomiZxmrw6p�
 com.MatrixFive.ShuZiWu缤纷数字屋	quick_app"jinmohan*ShuZiWu_AstroBox_Release2753dbb7:media/logo.pngBmedia/Preview.pngJ游戏J休闲J解压J娱乐RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcb
@@ -981,8 +977,6 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 com.skillman.pixelfishingtown像素渔镇	quick_app"QiYongWu*/astrobox-resource-com-skillman-pixelfishingtown26f2614f:media/logo.pngBmedia/像素渔镇.pngJ钓鱼J	养宠物J养成J游戏J宠物J萌宠J泰拉瑞亚RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-com.zb26.cc.mfstd.jiahaokuaipao嘉豪快跑	quick_app"jinmohan*.astrobox-resource-com-zb26-mfstd-jiahaokuaipao26f7f22b:media/logo.pngBmedia/haibao.pngJ跑酷J地铁跑酷J休闲J摸鱼J养成J酷跑J抽卡J收集J动作J解压J游戏J奶龙J嘉豪J嘉豪快跑RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
 force_paidp�
 979810222101萌宠泡泡堂表盘	watchface"
 jianding24*%pet-bomber-watchface-astrobox-release2256aa8d:media/icon.pngBmedia/cover.jpgJ萌宠J互动J像素J息屏J组件RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Z
@@ -1294,8 +1288,6 @@ xmws4xringp�
 force_paidp�
 979872911720BATTERY DRIVE	watchface"	DevonStee*astrobox-resource-979872911720269b009d:media/01-图标-1比1.pngBmedia/02-封面-Pro-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J橙色J黑色J蓝色J	数码管J	大数字J	控制台J警示斜纹J电量J心率JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
 com.kidming.roadflow无限公路	quick_app"mechanic42d-alt*&astrobox-resource-com-kidming-roadflow24201871:!media/02-圆形图标-480x480.pngB9media/无限公路-贯穿公路头图-暖黄对齐版.jpgJ交通模拟J	像素风J模拟驾驶J	红绿灯RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-979820261301赤狐冒险	watchface"cahkcs*FoxLeap2df52207:media/icon.pngBmedia/3-2.pngJ横版跳跃J动作冒险J跑酷J闯关J像素J平台跳跃J休闲J收集J皮肤RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 com.migulu.cafestella星光咖啡馆和死神之蝶	quick_app"hdhdhdhdh1551*'astrobox-resource-com-migulu-cafestella27445f4b:media/24621.pngBmedia/24697.jpgJgalgameJ游戏J	快应用RxiaomiZxmb9pZxmb10pZxmws5Zxmws3Zxmb10Zxmb9Zxmb10nfcZxmb11Zxmb11nfcZxmws4p�
 979840904601我的世界	watchface"andros92*"astrobox-resource-minecraft-native2a3e866e:media/icon.pngBmedia/cover.pngJ游戏J3DJ我的世界RxiaomiZxmb10pZxmb9pZxmb9b
@@ -1395,8 +1387,7 @@ force_paidp�
 com.h.rsck人生重开模拟器	quick_app"henrrybyhao*astrobox-resource-com-h-rsck241f53ee:media/about_icon.pngB%media/人生重开模拟器头图.pngJ人生J人生重开J重开J人生重开模拟器J游戏J	模拟器RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-	astrolink	AstroLinkcanopus"leset0ng*astrolink-release2a3eaf87:*media/0A02A05BCA1B8199E5629149A50F2CAF.pngB*media/4D26F567DBBD924655171AC974607B0F.pngJcanopusJ联机J模块J连接RxiaomiZxmb11Zxmb11nfcZxmb10pp�
+force_paidp�
 com.smalljelly.news随身新闻	quick_app"Nyx-233*astrobox-resource-pocketnews2673ad3f:media/95004.pngBmedia/95016.pngJ新闻J热点J头条J报纸RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 io.github.o_o1112.bandlevel腕上水平仪	quick_app"O-O1112*-astrobox-resource-io-github-o_o1112-bandlevel2c49c838:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J	水平仪J测量工具J小米手环9ProJ极简RxiaomiZxmrw5Z
@@ -1615,10 +1606,23 @@ xmrw5xringZxmws441Z
 xmws4xringZxmws4Zxmws3Zxmws541Zxmws5Zxmrw6Zxmb11nfcZxmb11p�
 979844758970腕上棋牌	watchface"
 Luoyuze111*astrobox-resource-9798447589702ca777b4:"media/腕上棋牌-方版1比1.pngBmedia/豆包 (10)_副本.pngJ联机J宁升J棋牌J	斗地主J	五子棋J	跑得快J象棋J围棋J原生JAIRxiaomiZxmb9pZxmb10pb
-force_paidp�
-979868498959	寻路者	watchface"t1t218*xunluzhe2a6d2927:media/分组 40.pngBmedia/容器 98.pngJ数据多功能J	多样式J	多配色RxiaomiZxmb10pb
 force_paidp�
 com.jpf.wrist.sunnyclimb越岭飞车	quick_app"jip79078-hash*yueling-racer-astrobox206036cc:media/icon.pngBmedia/cover-review-v3.jpgJ游戏J赛车J越野RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp
+force_paidp�
+"com.application.watch.offlinegames离线小游戏	quick_app"txcn727-coder*4astrobox-resource-com-application-watch-offlinegames2f83275a:media/1000005930.pngBmedia/1000007654.pngJ游戏J	快应用J离线RxiaomiZxmb9pZxmb10pb
+force_paidp�
+canopus_managerCanopus 模块管理器	watchface"Searchstars* Canopus-Manager-AstroBox-Release2eeee388:icon.pngB	cover.pngJCanopusJ	管理器JManagerRxiaomiZxmb10pZxmb11Zxmb11nfcj�
+enCanopus Module Manager�The on-device module manager and injector for Canopus.<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>j�
+zh-HantCanopus 模組管理器�為 Canopus 模組打造的手環端管理器與注入器。<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>*media/zh-Hant/cover.png2
+media/zh-Hant/cover.pngp�
+com.zb26.cc.mfstd.jiahaokuaipao嘉豪快跑	quick_app"jinmohan*.astrobox-resource-com-zb26-mfstd-jiahaokuaipao2cfa9421:media/logo.pngBmedia/haibao.pngJ跑酷J地铁跑酷J休闲J摸鱼J养成J酷跑J抽卡J收集J动作J解压J游戏J奶龙J嘉豪J嘉豪快跑RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
+force_paidp�
+979820261301赤狐冒险	watchface"cahkcs*FoxLeap2724fd71:media/icon.pngBmedia/3-2.pngJ横版跳跃J动作冒险J跑酷J闯关J像素J平台跳跃J休闲J收集J皮肤RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp�
+979802608530『笺』系列表盘	watchface"	Hanane571*astrobox-resource-97980260853024918088:media/1000137199.webpBmedia/1000137200.webpJ	二次元J	多样式J潮流J创新RxiaomiZxmrw5Zxmrw6b
+force_paidp�
+979868498959	寻路者	watchface"t1t218*xunluzhe2e264708:media/分组 40.pngBmedia/容器 117.pngJ数据多功能J	多样式J	多配色RxiaomiZxmb10pb
+force_paidp�
+	astrolink	AstroLinkcanopus"leset0ng*astrolink-release2f89943a:*media/0A02A05BCA1B8199E5629149A50F2CAF.pngB*media/4D26F567DBBD924655171AC974607B0F.pngJcanopusJ联机J模块J连接RxiaomiZxmb11Zxmb11nfcZxmb10pp
